@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TravelInFrance</string>
+    <string name="popular_attractions">Popular attractions</string>
+    <string name="recommended_hotels">Recommended Hotels</string>
+    <string name="hotel_search">Hotel Search</string>
+    <string name="input_hotel_name">Input Hotel Name</string>
+    <string name="search">Search</string>
+    <string name="account">Account</string>
+    <string name="join_us_now">Join us now</string>
+    <string name="discover_more">to discover more sights of France</string>
+    <string name="sign_in_up">Sign in/Up</string>
+    <string name="your_email">Your email address</string>
+    <string name="your_password">Your password</string>
+    <string name="sign_up">Sign/Up</string>
+    <string name="read_agreement">Read user agreement</string>
+</resources>
